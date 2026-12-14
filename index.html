@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Carta para meu amor — um pequeno lugar criado com amor, cartas, fotografias e lembranças.">
+    <meta name="theme-color" content="#5a3427">
+
+    <title>Um Caderno Para o Meu Amor</title>
+
+    <!-- fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Italiana&family=Parisienne&display=swap" rel="stylesheet">
+
+    <!-- icones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- abertura -->
+    <div class="welcome-screen" id="welcomeScreen" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle" aria-describedby="welcomeText" aria-hidden="true" hidden>
+        <span class="welcome-light welcome-light-one" aria-hidden="true"></span>
+
+        <span class="welcome-light welcome-light-two" aria-hidden="true"></span>
+
+        <div class="welcome-card">
+
+            <span class="welcome-tag">Para Laura, com amor</span>
+
+            <span class="welcome-seal" aria-hidden="true">
+                <i class="fa-solid fa-heart"></i>
+            </span>
+
+            <h2 id="welcomeTitle">Um pequeno presente feito especialmente para você, minha princesa.</h2>
+
+            <p id="welcomeText">Um pequeno caderno feito de palavras, fotografias e tudo aquilo que eu gostaria que você nunca esquecesse.</p>
+
+            <div class="welcome-actions">
+                <button class="welcome-button welcome-button-primary" id="welcomeButton" type="button">
+                    <i class="fa-solid fa-music"></i>
+                    <span>Abrir com música</span>
+                </button>
+
+                <button class="welcome-button welcome-button-secondary" id="welcomeSilentButton" type="button">Continuar sem música</button>
+            </div>
+
+            <small>Feito por mim, especialmente para você.</small>
+
+        </div>
+    </div>
+
+    <!-- acessibilidade -->
+    <a class="skip-link" href="#inicio">Ir para o conteúdo</a>
+
+    <!-- decoração -->
+    <div class="background-decoration" aria-hidden="true"></div>
+
+    <!-- música -->
+    <button class="music-button" id="musicButton" type="button" aria-label="Tocar música" title="Tocar música">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <audio id="backgroundMusic" preload="metadata" loop>
+        <source src="assets/audio/music.mp3" type="audio/mpeg">
+
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <!-- cabeçalho -->
+    <header class="header" id="header">
+        <div class="header-container">
+
+            <a href="#inicio" class="logo" aria-label="Ir para o início">
+                <span class="logo-symbol">✦</span>
+
+                <span class="logo-text">
+                    <span class="logo-text-desktop">Um Caderno Para o Meu Amor</span>
+                    <span class="logo-text-mobile">Caderno para Laura ♡</span>
+                </span>
+            </a>
+
+            <button class="menu-button" id="menuButton" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <ul class="navigation-list">
+                    <li>
+                        <a href="#inicio" class="navigation-link active" aria-current="page">Início</a>
+                    </li>
+
+                    <li>
+                        <a href="#sobre-ela" class="navigation-link">Sobre Você</a>
+                    </li>
+
+                    <li>
+                        <a href="#galeria" class="navigation-link">Galeria</a>
+                    </li>
+
+                    <li>
+                        <a href="#cartas" class="navigation-link">Cartas</a>
+                    </li>
+
+                    <li>
+                        <a href="#nosso-tempo" class="navigation-link">Nosso tempo</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- início -->
+        <section class="hero section" id="inicio">
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <span class="section-tag">Para a minha pessoa favorita</span>
+
+                    <h1 class="hero-title">
+                        Minha Princesa
+                        <span>Laura.</span>
+                    </h1>
+
+                    <p class="hero-text">Algumas histórias não são escritas para o mundo. Elas são guardadas com carinho e entregues apenas para uma pessoa especial.</p>
+
+                    <div class="hero-actions">
+
+                        <a href="#sobre-ela" class="button button-primary">
+                            <span>Abrir o caderno</span>
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+
+                        <a href="#cartas" class="button button-secondary">
+                            <i class="fa-regular fa-envelope"></i>
+                            <span>Ler minhas cartas</span>
+                        </a>
+
+                    </div>
+
+                    <blockquote class="hero-quote hero-quote-desktop">“Você sempre será a minha página favorita.”</blockquote>
+
+                </div>
+
+                <div class="hero-notebook">
+
+                    <div class="notebook-shadow"></div>
+
+                    <article class="notebook">
+
+                        <div class="notebook-spiral" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="notebook-page">
+
+                            <div class="pressed-flower" aria-hidden="true">
+                                <img class="lily-image" src="assets/images/lirio.png" alt="" draggable="false" decoding="async">
+                            </div>
+
+                            <figure class="hero-photo polaroid">
+
+                                <img src="assets/images/laura.jpeg" alt="Fotografia especial de Laura" decoding="async">
+
+                                <figcaption>Feito com amor, para você.</figcaption>
+
+                            </figure>
+
+                            <div class="handwritten-note">
+                                <p>Escrevo cada palavra pensando em você.</p>
+
+                                <span>♡</span>
+                            </div>
+
+                            <blockquote class="hero-quote-mobile" aria-hidden="true">“Você sempre será a minha página favorita.”</blockquote>
+
+                            <div class="paper-tape tape-one"></div>
+                            <div class="paper-tape tape-two"></div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+            <a href="#sobre-ela" class="scroll-indicator" aria-label="Ir para a próxima seção">
+                <span>Continue lendo</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- sobre ela -->
+        <section class="about section" id="sobre-ela">
+            <div class="section-container">
+
+                <header class="section-header">
+                    <div>
+                        <span class="section-tag">Minha inspiração</span>
+
+                        <h2 class="section-title">Laura</h2>
+                    </div>
+                </header>
+
+                <div class="about-layout">
+
+                    <div class="about-photo-area">
+
+                        <figure class="about-main-photo polaroid">
+
+                            <img src="assets/images/laura2.jpeg" alt="Laura em um momento especial" loading="lazy" decoding="async">
+
+                            <figcaption>A garota que deixa meus dias mais bonitos.</figcaption>
+
+                        </figure>
+
+                        <div class="about-small-photo polaroid">
+                            <img src="assets/images/laura3.jpeg" alt="Outra fotografia especial de Laura" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="lily-illustration" aria-hidden="true">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+
+                    </div>
+
+                    <article class="about-content paper-card">
+
+                        <span class="paper-pin" aria-hidden="true"></span>
+
+                        <p class="handwritten-title">Algumas coisas que amo em você...</p>
+
+                        <h3>Você transforma pequenos momentos em lembranças extraordinárias.</h3>
+
+                        <p>Existe algo especial na forma como você enxerga o mundo. Talvez seja o seu olhar artístico, o carinho pelas palavras ou a delicadeza presente nos seus pequenos gestos.</p>
+
+                        <p>Você carrega a beleza do outono, a profundidade do mar, a sensibilidade de quem ama escrever e a elegância de quem transforma a própria presença em arte.</p>
+
+                        <ul class="qualities-list">
+
+                            <li class="quality-item">
+                                <span class="quality-icon">
+                                    <i class="fa-solid fa-book-open"></i>
+                                </span>
+
+                                <div>
+                                    <strong>Leitora</strong>
+
+                                    <p>Você encontra novos mundos dentro de cada livro.</p>
+                                </div>
+                            </li>
+
+                            <li class="quality-item">
+                                <span class="quality-icon">
+                                    <i class="fa-solid fa-pen-nib"></i>
+                                </span>
+
+                                <div>
+                                    <strong>Escritora</strong>
+
+                                    <p>Suas palavras carregam sentimentos que nem sempre cabem em uma conversa.</p>
+                                </div>
+                            </li>
+
+                            <li class="quality-item">
+                                <span class="quality-icon">
+                                    <i class="fa-solid fa-camera-retro"></i>
+                                </span>
+
+                                <div>
+                                    <strong>Fotógrafa</strong>
+
+                                    <p>Você percebe beleza em detalhes que muitas pessoas não conseguem enxergar.</p>
+                                </div>
+                            </li>
+
+                            <li class="quality-item">
+                                <span class="quality-icon">
+                                    <i class="fa-solid fa-palette"></i>
+                                </span>
+
+                                <div>
+                                    <strong>Artística</strong>
+
+                                    <p>Sua criatividade transforma tudo ao seu redor.</p>
+                                </div>
+                            </li>
+
+                            <li class="quality-item">
+                                <span class="quality-icon">
+                                    <i class="fa-solid fa-water"></i>
+                                </span>
+
+                                <div>
+                                    <strong>Como o mar</strong>
+
+                                    <p>Linda, profunda e cheia de camadas.</p>
+                                </div>
+                            </li>
+
+                            <li class="quality-item">
+                                <span class="quality-icon">
+                                    <i class="fa-solid fa-shirt"></i>
+                                </span>
+
+                                <div>
+                                    <strong>Elegante</strong>
+
+                                    <p>Você faz da moda mais uma forma de expressar quem é.</p>
+                                </div>
+                            </li>
+
+                        </ul>
+
+                        <div class="about-signature">
+                            <span>Com todo o meu amor,</span>
+                            <strong>Marcos</strong>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- galeria -->
+        <section class="gallery section" id="galeria">
+            <div class="section-container">
+                <header class="section-header">
+
+                    <div>
+                        <span class="section-tag">Fotografias do coração</span>
+
+                        <h2 class="section-title">Minhas Fotos Favoritas</h2>
+                    </div>
+                </header>
+
+                <p class="section-description">Fotografias guardam momentos que o tempo não consegue levar. Aqui estão alguns dos meus momentos favoritos.</p>
+
+                <div class="gallery-board">
+
+                    <!-- botão para abrir as 20 fotos -->
+                    <button class="open-full-gallery" id="openFullGallery" type="button" aria-label="Abrir galeria completa com 20 fotografias" aria-haspopup="dialog" aria-controls="fullGalleryModal" aria-expanded="false">
+                        <i class="fa-regular fa-images"></i>
+
+                        <span>
+                            Ver todas
+                            <small>20 fotos</small>
+                        </span>
+                    </button>
+
+                    <figure class="gallery-item gallery-item-large polaroid" data-gallery-item>
+                        <button class="gallery-open-button" type="button" aria-label="Abrir fotografia: meu sorriso favorito">
+                            <img src="assets/images/galeria/foto1.jpeg" alt="Laura sorrindo em um momento especial" loading="lazy" decoding="async">
+
+                            <span class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </button>
+
+                        <figcaption>Meu sorriso favorito.</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item polaroid" data-gallery-item>
+                        <button class="gallery-open-button" type="button" aria-label="Abrir fotografia: Laura próxima ao mar">
+                            <img src="assets/images/galeria/foto2.jpeg" alt="Laura próxima ao mar" loading="lazy" decoding="async">
+
+                            <span class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </button>
+
+                        <figcaption>Você e o “mar”.</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item polaroid" data-gallery-item>
+                        <button class="gallery-open-button" type="button" aria-label="Abrir fotografia: a flor mais linda do mundo">
+                            <img src="assets/images/galeria/foto3.jpeg" alt="Laura segurando uma rosa" loading="lazy" decoding="async">
+
+                            <span class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </button>
+
+                        <figcaption>A flor mais linda do mundo.</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item gallery-item-wide polaroid" data-gallery-item>
+                        <button class="gallery-open-button" type="button" aria-label="Abrir fotografia: a paisagem mais bela">
+                            <img src="assets/images/galeria/foto4.jpeg" alt="Laura observando a paisagem" loading="lazy" decoding="async">
+
+                            <span class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </button>
+
+                        <figcaption>A paisagem mais bela que eu já vi.</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item polaroid" data-gallery-item>
+                        <button class="gallery-open-button" type="button" aria-label="Abrir fotografia: a beleza mora nos detalhes">
+                            <img src="assets/images/galeria/foto5.jpeg" alt="Laura em um ambiente iluminado" loading="lazy" decoding="async">
+
+                            <span class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </button>
+
+                        <figcaption>A beleza mora nos detalhes.</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item polaroid" data-gallery-item>
+                        <button class="gallery-open-button" type="button" aria-label="Abrir fotografia: o pôr do sol combina com você">
+                            <img src="assets/images/galeria/foto6.jpeg" alt="Laura iluminada pela luz do pôr do sol" loading="lazy" decoding="async">
+
+                            <span class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </button>
+
+                        <figcaption>O pôr do sol combina com você.</figcaption>
+                    </figure>
+
+                    <div class="gallery-decoration camera-decoration">
+                        <i class="fa-solid fa-camera-retro"></i>
+                    </div>
+
+                    <div class="gallery-decoration flower-decoration">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+
+                    <div class="gallery-decoration note-decoration">
+                        <p>“Eu guardaria todos os seus sorrisos para nunca me esquecer de como é bonito ser feliz ao seu lado.”</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- modal da galeria -->
+        <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visualização da fotografia">
+            <button class="gallery-modal-close" id="galleryModalClose" type="button" aria-label="Fechar fotografia">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <button class="gallery-modal-navigation gallery-modal-previous" id="galleryPrevious" type="button" aria-label="Fotografia anterior">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="gallery-modal-content">
+                <img id="galleryModalImage" src="" alt="" decoding="async">
+
+                <p id="galleryModalCaption"></p>
+            </div>
+
+            <button class="gallery-modal-navigation gallery-modal-next" id="galleryNext" type="button" aria-label="Próxima fotografia">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- galeria completa -->
+        <div class="full-gallery-modal" id="fullGalleryModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="fullGalleryTitle">
+            <div class="full-gallery-container">
+
+                <header class="full-gallery-header">
+
+                    <div>
+                        <span class="section-tag">Lembranças</span>
+
+                        <h2 id="fullGalleryTitle">Galeria</h2>
+
+                        <p>20 pequenos momentos que eu gostaria de guardar para sempre.</p>
+                    </div>
+
+                    <button class="full-gallery-close" id="fullGalleryClose" type="button" aria-label="Fechar galeria completa">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+
+                </header>
+
+                <div class="full-gallery-grid" id="fullGalleryGrid">
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 1">
+                            <img src="assets/images/galeria/foto1.jpeg" alt="Fotografia especial de Laura — foto 1" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 2">
+                            <img src="assets/images/galeria/foto2.jpeg" alt="Fotografia especial de Laura — foto 2" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 3">
+                            <img src="assets/images/galeria/foto3.jpeg" alt="Fotografia especial de Laura — foto 3" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 4">
+                            <img src="assets/images/galeria/foto4.jpeg" alt="Fotografia especial de Laura — foto 4" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 5">
+                            <img src="assets/images/galeria/foto5.jpeg" alt="Fotografia especial de Laura — foto 5" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 6">
+                            <img src="assets/images/galeria/foto6.jpeg" alt="Fotografia especial de Laura — foto 6" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 7">
+                            <img src="assets/images/galeria/foto7.jpeg" alt="Fotografia especial de Laura — foto 7" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 8">
+                            <img src="assets/images/galeria/foto8.jpeg" alt="Fotografia especial de Laura — foto 8" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 9">
+                            <img src="assets/images/galeria/foto9.jpeg" alt="Fotografia especial de Laura — foto 9" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 10">
+                            <img src="assets/images/galeria/foto10.jpeg" alt="Fotografia especial de Laura — foto 10" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 11">
+                            <img src="assets/images/galeria/foto11.jpeg" alt="Fotografia especial de Laura — foto 11" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 12">
+                            <img src="assets/images/galeria/foto12.jpeg" alt="Fotografia especial de Laura — foto 12" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 13">
+                            <img src="assets/images/galeria/foto13.jpeg" alt="Fotografia especial de Laura — foto 13" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 14">
+                            <img src="assets/images/galeria/foto14.jpeg" alt="Fotografia especial de Laura — foto 14" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 15">
+                            <img src="assets/images/galeria/foto15.jpeg" alt="Fotografia especial de Laura — foto 15" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 16">
+                            <img src="assets/images/galeria/foto16.jpeg" alt="Fotografia especial de Laura — foto 16" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 17">
+                            <img src="assets/images/galeria/foto17.jpeg" alt="Fotografia especial de Laura — foto 17" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 18">
+                            <img src="assets/images/galeria/foto18.jpeg" alt="Fotografia especial de Laura — foto 18" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 19">
+                            <img src="assets/images/galeria/foto19.jpeg" alt="Fotografia especial de Laura — foto 19" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                    <figure class="full-gallery-item" data-full-gallery-item>
+                        <button class="full-gallery-photo" type="button" aria-label="Abrir fotografia 20">
+                            <img src="assets/images/galeria/foto20.jpeg" alt="Fotografia especial de Laura — foto 20" loading="lazy" decoding="async">
+                        </button>
+                    </figure>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- cartas -->
+        <section class="letters section" id="cartas">
+            <div class="section-container">
+
+                <header class="section-header">
+                    <div>
+                        <span class="section-tag">Palavras que guardo</span>
+
+                        <h2 class="section-title">Cartas para você</h2>
+                    </div>
+                </header>
+
+                <p class="section-description">Algumas coisas são difíceis de dizer em voz alta. Por isso, resolvi escrevê-las.</p>
+
+                <div class="letters-layout">
+
+                    <div class="letters-list">
+
+                        <button class="letter-envelope active" data-letter="letterOne" type="button">
+                            <span class="envelope-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                            </span>
+
+                            <span class="envelope-content">
+                                <small>Carta I</small>
+                                <strong>Quando penso em você</strong>
+                                <span>Para ser lida com calma</span>
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <button class="letter-envelope" data-letter="letterTwo" type="button">
+                            <span class="envelope-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                            </span>
+
+                            <span class="envelope-content">
+                                <small>Carta II</small>
+                                <strong>As pequenas coisas</strong>
+                                <span>Detalhes que amo em você</span>
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <button class="letter-envelope" data-letter="letterThree" type="button">
+                            <span class="envelope-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                            </span>
+
+                            <span class="envelope-content">
+                                <small>Carta III</small>
+                                <strong>Sobre o futuro</strong>
+                                <span>Sonhos que gostaria de viver</span>
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <button class="letter-envelope" data-letter="letterFour" type="button">
+                            <span class="envelope-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                            </span>
+
+                            <span class="envelope-content">
+                                <small>Carta IV</small>
+                                <strong>Nos dias difíceis</strong>
+                                <span>Para quando precisar lembrar</span>
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="letter-reader">
+
+                        <article class="letter-paper active" id="letterOne" data-letter-content>
+                            <header class="letter-header">
+                                <span>Carta I</span>
+
+                                <time datetime="2026-07-26">26 de julho de 2026</time>
+                            </header>
+
+                            <h3>Quando penso em você</h3>
+
+                            <div class="letter-text">
+                                <p>Meu amor,</p>
+
+                                <p>Quando penso em você, lembro de todas as pequenas coisas que tornam sua presença tão especial. Lembro do seu jeito, sua personalidade, seu senso de humor, das suas palavras, da maneira como você observa o mundo e da delicadeza que existe até nos seus silêncios.</p>
+
+                                <p>Você faz com que momentos comuns se tornem importantes. É como se sua presença transformasse dias simples em páginas que eu gostaria de reler para sempre.</p>
+
+                                <p>Criei este lugar porque existem sentimentos que não cabem apenas em uma mensagem. Queria construir algo que você pudesse visitar sempre que desejasse lembrar o quanto é especial para mim.</p>
+
+                                <p>Obrigado por existir exatamente do jeitinho que você é, minha princesa.</p>
+                            </div>
+
+                            <footer class="letter-signature">
+                                <span>Com amor,</span>
+                                <strong>Marcos</strong>
+                            </footer>
+                        </article>
+
+                        <article class="letter-paper" id="letterTwo" data-letter-content hidden>
+                            <header class="letter-header">
+                                <span>Carta II</span>
+
+                                <time datetime="2026-07-26">Para os pequenos detalhes</time>
+                            </header>
+
+                            <h3>As pequenas coisas</h3>
+
+                            <div class="letter-text">
+                                <p>Meu amor,</p>
+
+                                <p>Gosto das coisas grandes em você, mas são os pequenos detalhes que permanecem comigo.</p>
+
+                                <p>Eu amo o seu sorriso, sua risada, seu cabelo, seus olhos castanhos, suas curvas, sua voz, seu cheiro, seu toque, seu carinho, seu cuidado, sua gentileza, sua teimosia e suas mãos delicadas e, ao mesmo tempo, tão fortes. Eu te amo de corpo e alma, Laura, meu amor. Amo a forma como você fala sobre aquilo que ama e o brilho que aparece nos seus olhos quando algo realmente importa.</p>
+
+                                <p>Gosto da sua relação com os livros, com a arte, com a moda, com as fotografias, com o mar, com as palavras e com absolutamente tudo que você ama.</p>
+
+                                <p>Talvez você não perceba, mas existe poesia em muitas das coisas que faz, meu bem.</p>
+                            </div>
+
+                            <footer class="letter-signature">
+                                <span>Sempre admirando você,</span>
+                                <strong>Marcos</strong>
+                            </footer>
+                        </article>
+
+                        <article class="letter-paper" id="letterThree" data-letter-content hidden>
+                            <header class="letter-header">
+                                <span>Carta III</span>
+
+                                <time datetime="2026-07-26">Para um dia que ainda chegará</time>
+                            </header>
+
+                            <h3>Sobre o futuro</h3>
+
+                            <div class="letter-text">
+                                <p>Meu amor,</p>
+
+                                <p>Quando imagino o futuro, não penso apenas em grandes acontecimentos. Penso em tardes tranquilas, passeios sem pressa, livros pela casa e fotografias de momentos que ainda viveremos.</p>
+
+                                <p>Penso em conhecer novos lugares com você, observar o mar, visitar galerias e floriculturas, descobrir cafeterias, viajar pelo mundo, conhecer lugares lindos e acompanhar cada nova versão da pessoa incrível que você está se tornando. Quero estar presente em todas as próximas versões da Laura.</p>
+
+                                <p>Não sei exatamente como serão os próximos capítulos, mas sei que vou adorar encontrar você em todos eles.</p>
+                            </div>
+
+                            <footer class="letter-signature">
+                                <span>Com esperança,</span>
+                                <strong>Marcos</strong>
+                            </footer>
+                        </article>
+
+                        <article class="letter-paper" id="letterFour" data-letter-content hidden>
+                            <header class="letter-header">
+                                <span>Carta IV</span>
+
+                                <time datetime="2026-07-26">Para os dias difíceis</time>
+                            </header>
+
+                            <h3>Para quando precisar lembrar</h3>
+
+                            <div class="letter-text">
+                                <p>Meu amor,</p>
+
+                                <p>Existem dias em que talvez você duvide de si mesma. Nesses dias, espero que volte a esta carta.</p>
+
+                                <p>Quero que se lembre de que você é forte, inteligente, talentosa, determinada, esforçada, sonhadora, você é uma mulher incrível e profundamente especial para mim, meu amor.</p>
+
+                                <p>Você não precisa ser perfeita. Não precisa ter todas as respostas. Não precisa carregar tudo sozinha. Eu estou aqui com você e sempre estarei. Sei muito bem o quanto você é forte e capaz, mas poderia deixar que eu carregasse um pouco do seu fardo quando as coisas estiverem muito difíceis?</p>
+
+                                <p>Mesmo nos dias em que você não consegue enxergar sua própria luz, ela continua ali. E eu continuo vendo, minha princesa.</p>
+                            </div>
+
+                            <footer class="letter-signature">
+                                <span>Ao seu lado,</span>
+                                <strong>Marcos</strong>
+                            </footer>
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- nosso tempo -->
+        <section class="time section" id="nosso-tempo">
+            <div class="section-container">
+
+                <header class="section-header">
+                    <div>
+                        <span class="section-tag">Cada segundo importa</span>
+
+                        <h2 class="section-title">Há quanto tempo amo você</h2>
+                    </div>
+                </header>
+
+                <div class="time-layout">
+
+                    <div class="time-content">
+
+                        <p class="time-introduction">Desde o dia em que percebi que você havia se tornado alguém verdadeiramente especial para mim...</p>
+
+                        <div class="love-counter" id="loveCounter" data-start-date="2026-06-10T18:03:00">
+                            <div class="counter-item">
+                                <strong id="years">00</strong>
+                                <span>anos</span>
+                            </div>
+
+                            <div class="counter-divider">:</div>
+
+                            <div class="counter-item">
+                                <strong id="months">00</strong>
+                                <span>meses</span>
+                            </div>
+
+                            <div class="counter-divider">:</div>
+
+                            <div class="counter-item">
+                                <strong id="days">00</strong>
+                                <span>dias</span>
+                            </div>
+
+                            <div class="counter-divider">:</div>
+
+                            <div class="counter-item">
+                                <strong id="hours">00</strong>
+                                <span>horas</span>
+                            </div>
+
+                            <div class="counter-divider">:</div>
+
+                            <div class="counter-item">
+                                <strong id="minutes">00</strong>
+                                <span>minutos</span>
+                            </div>
+
+                            <div class="counter-divider">:</div>
+
+                            <div class="counter-item">
+                                <strong id="seconds">00</strong>
+                                <span>segundos</span>
+                            </div>
+                        </div>
+
+                        <p class="time-message">E continuo encontrando novos motivos para amar você todos os dias.</p>
+
+                        <div class="time-heart" aria-hidden="true">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="memories-summary paper-card">
+
+                        <span class="paper-pin" aria-hidden="true"></span>
+
+                        <p class="handwritten-title">Algumas coisas que ainda quero viver com você...</p>
+
+                        <ul class="dream-list">
+
+                            <li>
+                                <span>
+                                    <i class="fa-solid fa-water"></i>
+                                </span>
+
+                                <p>Ver o pôr do sol perto do mar.</p>
+                            </li>
+
+                            <li>
+                                <span>
+                                    <i class="fa-solid fa-book-open"></i>
+                                </span>
+
+                                <p>Escolher livros um para o outro.</p>
+                            </li>
+
+                            <li>
+                                <span>
+                                    <i class="fa-solid fa-camera"></i>
+                                </span>
+
+                                <p>Criar um álbum cheio de histórias.</p>
+                            </li>
+
+                            <li>
+                                <span>
+                                    <i class="fa-solid fa-palette"></i>
+                                </span>
+
+                                <p>Visitar museus e exposições juntos.</p>
+                            </li>
+
+                            <li>
+                                <span>
+                                    <i class="fa-solid fa-mug-hot"></i>
+                                </span>
+
+                                <p>Passar tardes tranquilas em cafeterias.</p>
+                            </li>
+
+                            <li>
+                                <span>
+                                    <i class="fa-solid fa-plane"></i>
+                                </span>
+
+                                <p>Conhecer lugares lindos e incríveis ao seu lado.</p>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- página secreta -->
+        <section class="secret-section section" id="pequenas-coisas" aria-labelledby="secretTitle">
+            <div class="section-container">
+
+                <div class="secret-card">
+
+                    <span class="secret-label">Página secreta</span>
+
+                    <h2 id="secretTitle">O livro das pequenas coisas</h2>
+
+                    <p>Pequenos detalhes que talvez você nem perceba, mas que fazem com que eu goste ainda mais de você.</p>
+
+                    <div class="small-things-grid">
+
+                        <article class="small-thing">
+                            <span>01</span>
+
+                            <p>Gosto do jeito como você fala sobre as coisas que ama, e amo a sua espontaneidade.</p>
+                        </article>
+
+                        <article class="small-thing">
+                            <span>02</span>
+
+                            <p>Gosto da forma como seu cabelo parece carregar todas as cores do outono.</p>
+                        </article>
+
+                        <article class="small-thing">
+                            <span>03</span>
+
+                            <p>Gosto de imaginar os pensamentos que você transforma em palavras.</p>
+                        </article>
+
+                        <article class="small-thing">
+                            <span>04</span>
+
+                            <p>Sempre lembro de você quando vejo lírios ou gatos pretos.</p>
+                        </article>
+
+                        <article class="small-thing">
+                            <span>05</span>
+
+                            <p>O mar ficou mais bonito depois que comecei a associá-lo a você.</p>
+                        </article>
+
+                        <article class="small-thing">
+                            <span>06</span>
+
+                            <p>Você consegue ser delicada e forte ao mesmo tempo. Isso me encanta.</p>
+                        </article>
+
+                        <article class="small-thing">
+                            <span>07</span>
+
+                            <p>Eu amo como você sonha alto e corre atrás dos seus sonhos, mesmo com medo, você continua seguindo em frente.</p>
+                        </article>
+
+                        <article class="small-thing">
+                            <span>08</span>
+
+                            <p>Gosto de como a fotografia permite enxergar o mundo através dos seus olhos.</p>
+                        </article>
+
+                    </div>
+
+                    <div class="secret-message">
+
+                        <button class="secret-reveal" id="secretReveal" type="button" aria-expanded="false" aria-controls="secretMessage">
+                            <span class="secret-reveal-icon" aria-hidden="true">
+                                <i class="fa-solid fa-heart"></i>
+                            </span>
+
+                            <span id="secretRevealLabel">Revelar uma última mensagem</span>
+                        </button>
+
+                        <blockquote class="secret-reveal-text" id="secretMessage" aria-live="polite" hidden>“Se eu pudesse transformar tudo o que sinto por você em páginas, este caderno nunca teria fim. Eu te amo, raposinha.”</blockquote>
+
+                    </div>
+
+                    <a href="#inicio" class="button button-secondary">
+                        <i class="fa-solid fa-bookmark"></i>
+                        <span>Voltar ao início</span>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- rodapé -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <span class="logo-symbol">✦</span>
+
+                <div>
+                    <strong>Um Caderno Para o Meu Amor</strong>
+
+                    <p>Um pequeno lugar feito especialmente para você.</p>
+                </div>
+            </div>
+
+            <blockquote class="daily-quote" id="dailyQuote">“Algumas pessoas parecem lar.”</blockquote>
+
+            <a href="#pequenas-coisas" class="secret-link" aria-label="Abrir página secreta" title="Existe algo escondido aqui">
+                <i class="fa-solid fa-leaf"></i>
+            </a>
+
+            <p class="copyright">© 2026 Marcos Alexandre. Feito com todo o meu amor.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- javascript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
